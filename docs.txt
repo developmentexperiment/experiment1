@@ -1,0 +1,7 @@
+twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+
+pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple my_package
+
+twine upload dist/*
+
+
